@@ -3,7 +3,7 @@
 | Número de lenguajes	         |        | 	     |		        |	        | 
 | Integración con repositorios   |        | 	     |		        |	        | 
 | Independiente/cloud	         |        | 	     |		        |	        | 
-| Número de métricas de código.  |        | 	     |		        |	        | 
+| Número de métricas de código   |        | 	     |		        |	        | 
 | Número de características      |        | 	     |		        |	        | 
 | Conf. reglas/issue/heurísticas |        | 	     |		        |	        | 
 | Exportación de resultados      |        | 	     |		        |	        | 
