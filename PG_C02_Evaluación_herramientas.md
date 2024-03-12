@@ -8,7 +8,7 @@
 | Conf. reglas/issue/heurísticas |        | Si     | Si		        |	  Sí    | 
 | Exportación de resultados      |        | Si	     | Si	        |	  Sí    | 
 | Num indicadores gráficos       |        | 5	     | 5	        |	        | 6
-| ¿Analiza la deuda técnica?     |        | Si	     | Si	        |	        | 
+| ¿Analiza la deuda técnica?     |        | Si	     | Si	        |	        | Sí
 | ¿Gestiona rev manuales y FP    |        | No	     | Si	        |	        | 
 | ¿Licencia de la aplicación?    |        | Gratuita	     | Gratuita y de pago	        |	Gratuita y de pago      | 
 
