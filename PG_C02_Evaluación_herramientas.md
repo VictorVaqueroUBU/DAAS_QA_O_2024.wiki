@@ -5,8 +5,8 @@
 | Independiente/cloud	         |        | Cloud  | Cloud	|        Cloud  | 
 | Número de métricas de código   |        | 5      | 10	        |	 9      | 
 | Número de características      |        | 4 (Fiabilidad, Seguridad, Mantenibilidad, Complejidad)     |		        |	        | 
-| Conf. reglas/issue/heurísticas |        | Si     | Si		        |	        | 
-| Exportación de resultados      |        | Si	     | Si	        |	        | 
+| Conf. reglas/issue/heurísticas |        | Si     | Si		        |	  Sí    | 
+| Exportación de resultados      |        | Si	     | Si	        |	  Sí    | 
 | Num indicadores gráficos       |        | 5	     | 5	        |	        | 
 | ¿Analiza la deuda técnica?     |        | Si	     | Si	        |	        | 
 | ¿Gestiona rev manuales y FP    |        | No	     | Si	        |	        | 
