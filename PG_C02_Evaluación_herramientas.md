@@ -9,7 +9,7 @@
 | Exportación de resultados      |        | Si	     | Si	        |	  Sí    | 
 | Num indicadores gráficos       |        | 5	     | 5	        |	   6    | 
 | ¿Analiza la deuda técnica?     |        | Si	     | Si	        |	  Sí    |
-| ¿Gestiona rev manuales y FP    |        | No	     | Si	        |	        | 
+| ¿Gestiona rev manuales y FP    |        | No	     | Si	        |	  Sí    | 
 | ¿Licencia de la aplicación?    |        | Gratuita	     | Gratuita y de pago	        |	Gratuita y de pago      | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
