@@ -94,3 +94,24 @@
 | Tipo escala          |  Nominal                                                                          |
 | Tipo medida          |  Valores nominales: [Sí\|No]                                                      |
 | Fuente de medición   |  Documentación oficial y herramienta
+
+
+| Nombre medida 10      |  ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?
+|----------------------|--------------------------|
+| Propósito            |  Observar si la herramienta revisa manuales y falsos positivos                    |
+| Método de aplicación |  Búsqueda en la documentación oficial y en la propia herramienta                  |
+| Medición fórmula     |  X = Sí, revisa manuales y falsos positivos. X = No, no revisa manuales ni falsos positivos                          |
+| Interpretación       |  [Sí\|No]                                                                         |
+| Tipo escala          |  Nominal                                                                          |
+| Tipo medida          |  Valores nominales: [Sí\|No]                                                      |
+| Fuente de medición   |  Documentación oficial y herramienta
+
+| Nombre medida 11     |  ¿Qué tipo de licencia tiene la aplicación?
+|----------------------|--------------------------|
+| Propósito            |  Observar el tipo de licenciamiento de la aplicación  |
+| Método de aplicación |  Búsqueda en la opción de pricing de la herramienta   |
+| Medición fórmula     |  [Pago\|Gratuita\|Gratuita y de pago]                           |
+| Interpretación       |  Si la herramienta es gratuita, mejor                                             |
+| Tipo escala          |  Nominal                                                                          |
+| Tipo medida          |  Valores nominales: [Pago\|Gratuita\|Gratuita y de pago]                                                  |
+| Fuente de medición   |  Apartado de princing de la herramienta
