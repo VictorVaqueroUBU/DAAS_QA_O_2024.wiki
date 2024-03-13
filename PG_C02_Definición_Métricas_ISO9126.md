@@ -44,15 +44,15 @@
 | Fuente de medición   |  Documentación oficial de la aplicación|
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      | Número de características (Reliability, Security, Maintainability...)  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Contabilizar el total de características que la aplicación puede medir       |
+| Método de aplicación | Búsqueda en la documentación oficial de la herramienta y conteo                     |
+| Medición fórmula     |  X = número de características|
+| Interpretación       |  0 < X. Mejor cuando mayor sea X|
+| Tipo escala          |  Absoluta                        |
+| Tipo medida          |  X = count                        |
+| Fuente de medición   |  Documentación oficial de la herramienta                        |
 
 
 | Nombre medida 6      | 						  |
