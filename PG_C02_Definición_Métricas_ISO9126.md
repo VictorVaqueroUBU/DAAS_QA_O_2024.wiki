@@ -18,59 +18,79 @@
 | Medición fórmula     |  X = A donde A es el número de repositorios de gestión de proyectos soportados|
 | Interpretación       |  0 < X. Mejor cuando mayor sea X                                              |
 | Tipo escala          |  Absoluta                                                                     |
-| Tipo medida          |  X = count A                                                                    |
+| Tipo medida          |  X = count A                                                                  |
 | Fuente de medición   |  Información obtenida por la documentación de la herramienta                  | 
 
 
-| Nombre medida 3      | Herramienta independiente o sólo accesible desde servicio on cloud  |
+| Nombre medida 3      |  Herramienta independiente o sólo accesible desde servicio on cloud |
 |----------------------|--------------------------|
-| Propósito            | Indicar el tipo de hosteo de la aplicación                           |
-| Método de aplicación | Buscar la información en la documentación oficial                    |
-| Medición fórmula     | [Independiente\|Local\|Ambos]                                          |
-| Interpretación       | Relativa a necesidades. Si incluye ambas opciones, mejor             |
-| Tipo escala          | Nominal                                                              |
-| Tipo medida          | Valores nominales: [Independiente\|Local\|Ambos]                       |
-| Fuente de medición   | Documentación oficial de la herramienta                              |
+| Propósito            |  Indicar el tipo de hosteo de la aplicación                         |
+| Método de aplicación |  Buscar la información en la documentación oficial                  |
+| Medición fórmula     |  [Cloud\|Local\|Ambos]                                              |
+| Interpretación       |  Relativa a necesidades. Si incluye ambas opciones, mejor           |
+| Tipo escala          |  Nominal                                                            |
+| Tipo medida          |  Valores nominales: [Cloud\|Local\|Ambos]                           |
+| Fuente de medición   |  Documentación oficial de la herramienta                            |
 
 
 | Nombre medida 4      |  Número de métricas(Lines of Code, Bugs Vulnerabilities, Code Smell, Coverage, Duplications)|
 |----------------------|--------------------------|
-| Propósito            | ¿Cuantos métricas de código tiene la herramienta?|
-| Método de aplicación |  Contar el número de métricas                    |
-| Medición fórmula     |  X = A donde A es el número de métricas          |
-| Interpretación       |  0 < X. Mejor cuando mayor sea X                 |
-| Tipo escala          |  Absoluta                                        |
-| Tipo medida          |  X = count A                                     |
-| Fuente de medición   |  Documentación oficial de la aplicación          |
+| Propósito            |  ¿Cuantos métricas de código tiene la herramienta?|
+| Método de aplicación |  Contar el número de métricas                     |
+| Medición fórmula     |  X = A donde A es el número de métricas           |
+| Interpretación       |  0 < X. Mejor cuando mayor sea X                  |
+| Tipo escala          |  Absoluta                                         |
+| Tipo medida          |  X = count A                                      |
+| Fuente de medición   |  Documentación oficial y herramienta.             |
 
 
-| Nombre medida 5      | Número de características (Reliability, Security, Maintainability...)  |
+| Nombre medida 5      |  Número de características (Reliability, Security, Maintainability...) |
 |----------------------|--------------------------|
-| Propósito            | Contabilizar el total de características que la aplicación puede medir |
-| Método de aplicación | Búsqueda en la documentación oficial de la herramienta y conteo        |
+| Propósito            |  Contabilizar el total de características que la aplicación puede medir|
+| Método de aplicación |  Búsqueda en la documentación oficial de la herramienta y conteo       |
 | Medición fórmula     |  X = A donde A es el número de características                         |
 | Interpretación       |  0 < X. Mejor cuando mayor sea X                                       |
 | Tipo escala          |  Absoluta                                                              |
 | Tipo medida          |  X = count A                                                           |
-| Fuente de medición   |  Documentación oficial de la herramienta                               |
+| Fuente de medición   |  Documentación oficial y herramienta.                                  |
 
 
 | Nombre medida 6      |  Configuración de reglas/issue/heurísticas de calidad|
 |----------------------|--------------------------|
-| Propósito            |  ¿Permite la plataforma la coniguración de reglas/issue/heurísticas de calidad? |
-| Método de aplicación |  X = verdadero o falso                                                          |
-| Medición fórmula     |  X = Sí, se puede configurar. X = No, no se puede configurar                    |
-| Interpretación       |  [Sí\|No]                                                                        |
-| Tipo escala          |  Nominal                                                                        |
-| Tipo medida          |  Valores nominales: [Sí\|No]                                                     |
-| Fuente de medición   |  Documentación oficial de la herramienta                                        |
+| Propósito            |  ¿Permite la plataforma la configuración de reglas/issue/heurísticas de calidad?  |
+| Método de aplicación |  Búsqueda en la documentación oficial de la herramienta o en la propia herramienta|
+| Medición fórmula     |  X = Sí, se puede configurar. X = No, no se puede configurar                      |
+| Interpretación       |  [Sí\|No]                                                                         |
+| Tipo escala          |  Nominal                                                                          |
+| Tipo medida          |  Valores nominales: [Sí\|No]                                                      |
+| Fuente de medición   |  Documentación oficial y herramienta.                                             |
 
-| Nombre medida 7     | Exportación de resultados (cvs/html/xml)    				         |
+| Nombre medida 7      |  Exportación de resultados (cvs/html/xml)    				         |
 |----------------------|--------------------------|
-| Propósito            | ¿Cuántos formatos de exportación permite la herramienta?                            |
-| Método de aplicación | Búsqueda y conteo en la documentación oficial de la herramienta o en la propia herramienta                         |
-| Medición fórmula     | X = A donde A es el número de formatos  |
-| Interpretación       | Cuantos más formatos, mejor             |
-| Tipo escala          | Absoluta                                |
-| Tipo medida          | X = count A                             |
-| Fuente de medición   | Documentación oficial y herramienta     |
+| Propósito            |  ¿Permite exportación la herramienta?                            |
+| Método de aplicación |  Búsqueda en la documentación oficial de la herramienta o en la propia herramienta|
+| Medición fórmula     |  X = Sí, se puede exportar. X = No, no se puede exportar                          |
+| Interpretación       |  [Sí\|No]                                                                         |
+| Tipo escala          |  Nominal                                                                          |
+| Tipo medida          |  Valores nominales: [Sí\|No]                                                      |
+| Fuente de medición   |  Documentación oficial y herramienta                                              |
+
+| Nombre medida 8      |  Número de indicadores gráficos con los que trabaja |
+|----------------------|--------------------------|
+| Propósito            |  ¿Cuántos indicadores gráficos ofrece la herramienta?                            |
+| Método de aplicación |  Búsqueda y conteo en la documentación oficial de la herramienta o en la propia herramienta|
+| Medición fórmula     |  X = A donde A es el indicadores gráficos|
+| Interpretación       |  Cuantos más indicadores gráficos, mejor |
+| Tipo escala          |  Absoluta                                |
+| Tipo medida          |  X = count A                             |
+| Fuente de medición   |  Documentación oficial y herramienta     |
+
+| Nombre medida 9      |  ¿Analiza la deuda técnica? |
+|----------------------|--------------------------|
+| Propósito            |  Observar si analiza la deuda técnica   |
+| Método de aplicación |  Búsqueda en la documentación oficial de la herramienta o en la propia herramienta|
+| Medición fórmula     |  X = Sí, se puede exportar. X = No, no se puede exportar                          |
+| Interpretación       |  [Sí\|No]                                                                         |
+| Tipo escala          |  Nominal                                                                          |
+| Tipo medida          |  Valores nominales: [Sí\|No]                                                      |
+| Fuente de medición   |  Documentación oficial y herramienta
