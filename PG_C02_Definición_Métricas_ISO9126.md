@@ -11,15 +11,15 @@
 
 
 
-| Nombre medida 2      | 						  |
+| Nombre medida 2      |  Total de repositorios de gestión de proyectos soportados  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  ¿Número de repositorios de gestión de proyectos que soporta la herramienta |
+| Método de aplicación |  Buscar y contar el número de repositorios de gestión de proyectos soportados|
+| Medición fórmula     |  X = A donde A es el número de repositorios de gestión de proyectos soportados|
+| Interpretación       |  0<X. Mejor cuando mayor sea X|
+| Tipo escala          |  Absoluta|
+| Tipo medida          |  X = count|
+| Fuente de medición   |  Información obtenida por la documentación de la herramienta| 
 
 
 | Nombre medida 3      | 						  |
