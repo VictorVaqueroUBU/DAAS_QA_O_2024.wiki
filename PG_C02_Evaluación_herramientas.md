@@ -7,7 +7,7 @@
 | Número de características      |    4   | 4 (Fiabilidad, Seguridad, Mantenibilidad, Complejidad)|    4		        |	  9      | 
 | Conf. reglas/issue/heurísticas |   Sí   | Sí     | Sí		        |	  Sí    | 
 | Exportación de resultados      |   No   | Sí	   | Sí	        |	  Sí    | 
-| Num indicadores gráficos       |    8   | 5	   | 5	        |	   6    | 
+| Num indicadores gráficos       |    4   | 5	   | 5	        |	   6    | 
 | ¿Analiza la deuda técnica?     |   Sí   | Sí	   | Sí	        |	  Sí    |
 | ¿Gestiona rev manuales y FP    |   Sí   | No	   | Sí	        |	  Sí    | 
 | ¿Licencia de la aplicación?    | Gratuita y de pago| Gratuita | Gratuita y de pago|	Gratuita y de pago| 
