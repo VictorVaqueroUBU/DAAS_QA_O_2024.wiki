@@ -11,12 +11,12 @@
 
 
 
-| Nombre medida 2      |  Total de repositorios de gestión de proyectos soportados  |
+| Nombre medida 2      |  Integración con repositorios de gestión de proyectos (Github, Bitbucket, GitLab)|
 |----------------------|--------------------------|
-| Propósito            |  ¿Número de repositorios de gestión de proyectos que soporta la herramienta |
+| Propósito            |  ¿Cuantos repositorios de gestión de proyectos que soporta la herramienta? |
 | Método de aplicación |  Buscar y contar el número de repositorios de gestión de proyectos soportados|
 | Medición fórmula     |  X = A donde A es el número de repositorios de gestión de proyectos soportados|
-| Interpretación       |  0<X. Mejor cuando mayor sea X|
+| Interpretación       |  0 < X. Mejor cuando mayor sea X|
 | Tipo escala          |  Absoluta|
 | Tipo medida          |  X = count|
 | Fuente de medición   |  Información obtenida por la documentación de la herramienta| 
@@ -33,15 +33,15 @@
 | Fuente de medición   | Documentación oficial de la herramienta                              |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      |  Número de métricas(Lines of Code, Bugs Vulnerabilities, Code Smell, Coverage, Duplications)|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuantos métricas de código tiene la herramienta?|
+| Método de aplicación |  Contar el número de métricas|
+| Medición fórmula     |  X = número de métricas|
+| Interpretación       |  0 < X. Mejor cuando mayor sea X|
+| Tipo escala          |  Absoluta |
+| Tipo medida          |  X = count|
+| Fuente de medición   |  Documentación oficial de la aplicación|
 
 
 | Nombre medida 5      | 						  |
