@@ -14,8 +14,13 @@ Nos ofrece plugins para poder analizar los archivos de test tambien, y añadir y
 
 
 ## Conclusiones Codacy
+Codacy es una plataforma cloud que realiza análisis estático de código para identificar problemas de calidad del código, como errores, vulnerabilidades de seguridad, code smells y duplicaciones de código, siendo compatible con más de 40 lenguajes de programación, incluyendo Java, JavaScript, Python, Ruby, PHP, Kotlin, Swift, Go…
 
+Esta herramienta se integra con sistemas de control de versiones (VCS) como GitHub, GitLab y Bitbucket, permitiendo gestionar falsos positivos y revisiones manuales, lo que mejora la precisión del análisis y reduce la carga de trabajo asociada con la revisión de problemas no válidos. 
 
+Tambien ofrece informes detallados sobre la calidad del código, incluyendo métricas de calidad, tendencias de código, distribución de problemas y cobertura de pruebas.
+
+Codacy ofrece una variedad de opciones de licencia, incluidas licencias gratuitas y licencias de pago, lo que permite adaptarse a las necesidades de diferentes tipos de usuarios y organizaciones, siendo una herramienta que ayuda a los equipos de desarrollo en la mejora de la calidad del código, automatizando procesos de análisis estático y garantizando la entrega de software de calidad.
 
 ## Conclusiones Code Climate
 
