@@ -32,7 +32,9 @@ Además, el análisis de la deuda técnica y la gestión de revisiones manuales 
 
 ## Conclusión de general 
 Las herramientas de análisis de código SonarCloud, Codebeat, Codacy y Code Climate ofrecen soluciones en la nube para evaluar y mejorar la calidad del código en proyectos de software. 
+
 SonarCloud destaca por su fácil integración con múltiples lenguajes de programación y plataformas de DevOps, ofreciendo métricas detalladas y una configuración ágil de las quality gates. 
+
 Codebeat, aunque no ofrece instalación local, soporta varios lenguajes y plataformas, proporcionando métricas básicas y una puntuación de calidad del código. 
 
 Por otro lado, Codacy es compatible con más de 40 lenguajes, integra revisiones manuales y gestión de falsos positivos, y ofrece informes detallados sobre la calidad del código. 
