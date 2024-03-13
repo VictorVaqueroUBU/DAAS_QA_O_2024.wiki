@@ -23,7 +23,11 @@ Tambien ofrece informes detallados sobre la calidad del código, incluyendo mét
 Codacy ofrece una variedad de opciones de licencia, incluidas licencias gratuitas y licencias de pago, lo que permite adaptarse a las necesidades de diferentes tipos de usuarios y organizaciones, siendo una herramienta que ayuda a los equipos de desarrollo en la mejora de la calidad del código, automatizando procesos de análisis estático y garantizando la entrega de software de calidad.
 
 ## Conclusiones Code Climate
+Code Climate es una herramienta diseñada para evaluar y mejorar la calidad del código fuente en proyectos de software. Al observar las características listadas en la imagen, podemos destacar que Code Climate soporta 11 lenguajes de programación y ofrece integración con un repositorio, lo que sugiere que es capaz de trabajar con diversos proyectos y equipos de desarrollo.
 
+La herramienta es basada en la nube (cloud), lo que indica que puede ser utilizada sin instalaciones complejas y es accesible desde diferentes dispositivos y lugares. Con 10 métricas de código, Code Climate ofrece un análisis detallado y multifacético del código, cubriendo posiblemente aspectos como la mantenibilidad, la complejidad, y otros factores clave que pueden influir en la calidad y el rendimiento del código.
+
+Además, el análisis de la deuda técnica y la gestión de revisiones manuales y de los puntos de función (FP) muestran que Code Climate no solo se enfoca en el código en sí, sino también en los procesos de desarrollo a largo plazo, ayudando a los equipos a identificar y abordar tempranamente los problemas que podrían convertirse en obstáculos más adelante.
 
 
 ## Conclusión de general 
