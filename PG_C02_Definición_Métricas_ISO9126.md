@@ -18,7 +18,7 @@
 | Medición fórmula     |  X = A donde A es el número de repositorios de gestión de proyectos soportados|
 | Interpretación       |  0 < X. Mejor cuando mayor sea X                                              |
 | Tipo escala          |  Absoluta                                                                     |
-| Tipo medida          |  X = count                                                                    |
+| Tipo medida          |  X = count A                                                                    |
 | Fuente de medición   |  Información obtenida por la documentación de la herramienta                  | 
 
 
@@ -60,17 +60,17 @@
 | Propósito            |  ¿Permite la plataforma la coniguración de reglas/issue/heurísticas de calidad? |
 | Método de aplicación |  X = verdadero o falso                                                          |
 | Medición fórmula     |  X = Sí, se puede configurar. X = No, no se puede configurar                    |
-| Interpretación       |  [Sí|No]                                                                        |
+| Interpretación       |  [Sí\|No]                                                                        |
 | Tipo escala          |  Nominal                                                                        |
-| Tipo medida          |  Valores nominales: [Sí|No]                                                     |
+| Tipo medida          |  Valores nominales: [Sí\|No]                                                     |
 | Fuente de medición   |  Documentación oficial de la herramienta                                        |
 
 | Nombre medida 7     | Exportación de resultados (cvs/html/xml)    				         |
 |----------------------|--------------------------|
 | Propósito            | ¿Cuántos formatos de exportación permite la herramienta?                            |
-| Método de aplicación | Búsqueda en la documentación oficial de la herramienta o en la propia herramienta                         |
-| Medición fórmula     |       X = número de características                    |
-| Interpretación       | Cuantos más formatos, mejor.                         |
-| Tipo escala          |                         |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Método de aplicación | Búsqueda y conteo en la documentación oficial de la herramienta o en la propia herramienta                         |
+| Medición fórmula     | X = A donde A es el número de formatos |
+| Interpretación       | Cuantos más formatos, mejor                         |
+| Tipo escala          | Absoluta                        |
+| Tipo medida          | X = count A                         |
+| Fuente de medición   | Documentación oficial y herramienta                         |
