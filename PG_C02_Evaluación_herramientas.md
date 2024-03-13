@@ -3,7 +3,7 @@
 | Número de lenguajes	         |   +40  | 15     | 11	        |	 33     |
 | Integración con repositorios   |    3   | 3      | 1	        |	 4      | 
 | Independiente/cloud	         |  Cloud | Cloud  | Cloud	|        Cloud  | 
-| Número de métricas de código   |    5   | 5      | 10	        |	 9      | 
+| Número de métricas de código   |    5   | 5      | 10	        |	 11      | 
 | Número de características      |    4   | 4 (Fiabilidad, Seguridad, Mantenibilidad, Complejidad)|    4		        |	  9      | 
 | Conf. reglas/issue/heurísticas |   Sí   | Sí     | Sí		        |	  Sí    | 
 | Exportación de resultados      |   No   | Sí	   | Sí	        |	  Sí    | 
