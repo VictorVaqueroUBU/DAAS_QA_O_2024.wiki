@@ -96,7 +96,7 @@
 | Fuente de medición   |  Documentación oficial y herramienta
 
 
-| Nombre medida 10      |  ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?
+| Nombre medida 10      |  ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación? |
 |----------------------|--------------------------|
 | Propósito            |  Observar si la herramienta revisa manuales y falsos positivos                    |
 | Método de aplicación |  Búsqueda en la documentación oficial y en la propia herramienta                  |
@@ -106,7 +106,7 @@
 | Tipo medida          |  Valores nominales: [Sí\|No]                                                      |
 | Fuente de medición   |  Documentación oficial y herramienta
 
-| Nombre medida 11     |  ¿Qué tipo de licencia tiene la aplicación?
+| Nombre medida 11     |  ¿Qué tipo de licencia tiene la aplicación?                                       |
 |----------------------|--------------------------                                                         |
 | Propósito            |  Observar el tipo de licenciamiento de la aplicación                              |
 | Método de aplicación |  Búsqueda en la opción de pricing de la herramienta                               |
