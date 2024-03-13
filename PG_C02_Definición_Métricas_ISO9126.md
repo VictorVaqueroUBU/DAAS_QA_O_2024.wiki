@@ -26,10 +26,10 @@
 |----------------------|--------------------------|
 | Propósito            | Indicar el tipo de hosteo de la aplicación                           |
 | Método de aplicación | Buscar la información en la documentación oficial                    |
-| Medición fórmula     | [Independiente|Local|Ambos]                                          |
+| Medición fórmula     | [Independiente\|Local\|Ambos]                                          |
 | Interpretación       | Relativa a necesidades. Si incluye ambas opciones, mejor             |
 | Tipo escala          | Nominal                                                              |
-| Tipo medida          | Valores nominales: [Independiente|Local|Ambos]                       |
+| Tipo medida          | Valores nominales: [Independiente\|Local\|Ambos]                       |
 | Fuente de medición   | Documentación oficial de la herramienta                              |
 
 
@@ -65,12 +65,12 @@
 | Tipo medida          |  Valores nominales: [Sí|No]                                                     |
 | Fuente de medición   |  Documentación oficial de la herramienta                                        |
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7     | Exportación de resultados (cvs/html/xml)    				         |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
+| Propósito            | ¿Cuántos formatos de exportación permite la herramienta?                            |
+| Método de aplicación | Búsqueda en la documentación oficial de la herramienta o en la propia herramienta                         |
+| Medición fórmula     |       X = número de características                    |
+| Interpretación       | Cuantos más formatos, mejor.                         |
+| Tipo escala          |                         |
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
