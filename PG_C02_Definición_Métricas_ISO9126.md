@@ -22,15 +22,15 @@
 | Fuente de medición   |  Información obtenida por la documentación de la herramienta| 
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | Herramienta independiente o sólo accesible desde servicio on cloud  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Indicar el tipo de hosteo de la aplicación                           |
+| Método de aplicación | Buscar la información en la documentación oficial                    |
+| Medición fórmula     | [Independiente|Local|Ambos]                                          |
+| Interpretación       | Relativa a necesidades. Si incluye ambas opciones, mejor             |
+| Tipo escala          | Nominal                                                              |
+| Tipo medida          | Valores nominales: [Independiente|Local|Ambos]                       |
+| Fuente de medición   | Documentación oficial de la herramienta                              |
 
 
 | Nombre medida 4      | 						  |
