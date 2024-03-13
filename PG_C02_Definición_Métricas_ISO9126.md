@@ -107,11 +107,11 @@
 | Fuente de medición   |  Documentación oficial y herramienta
 
 | Nombre medida 11     |  ¿Qué tipo de licencia tiene la aplicación?
-|----------------------|--------------------------|
-| Propósito            |  Observar el tipo de licenciamiento de la aplicación  |
-| Método de aplicación |  Búsqueda en la opción de pricing de la herramienta   |
-| Medición fórmula     |  [Pago\|Gratuita\|Gratuita y de pago]                           |
+|----------------------|--------------------------                                                         |
+| Propósito            |  Observar el tipo de licenciamiento de la aplicación                              |
+| Método de aplicación |  Búsqueda en la opción de pricing de la herramienta                               |
+| Medición fórmula     |  [Pago\|Gratuita\|Gratuita y de pago]                                             |
 | Interpretación       |  Si la herramienta es gratuita, mejor                                             |
 | Tipo escala          |  Nominal                                                                          |
-| Tipo medida          |  Valores nominales: [Pago\|Gratuita\|Gratuita y de pago]                                                  |
+| Tipo medida          |  Valores nominales: [Pago\|Gratuita\|Gratuita y de pago]                          |
 | Fuente de medición   |  Apartado de princing de la herramienta
