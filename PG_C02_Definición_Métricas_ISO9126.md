@@ -37,10 +37,10 @@
 |----------------------|--------------------------|
 | Propósito            | ¿Cuantos métricas de código tiene la herramienta?|
 | Método de aplicación |  Contar el número de métricas                    |
-| Medición fórmula     |  X = número de métricas                          |
+| Medición fórmula     |  X = A donde A es el número de métricas          |
 | Interpretación       |  0 < X. Mejor cuando mayor sea X                 |
 | Tipo escala          |  Absoluta                                        |
-| Tipo medida          |  X = count                                       |
+| Tipo medida          |  X = count A                                     |
 | Fuente de medición   |  Documentación oficial de la aplicación          |
 
 
@@ -48,10 +48,10 @@
 |----------------------|--------------------------|
 | Propósito            | Contabilizar el total de características que la aplicación puede medir |
 | Método de aplicación | Búsqueda en la documentación oficial de la herramienta y conteo        |
-| Medición fórmula     |  X = número de características                                         |
+| Medición fórmula     |  X = A donde A es el número de características                         |
 | Interpretación       |  0 < X. Mejor cuando mayor sea X                                       |
 | Tipo escala          |  Absoluta                                                              |
-| Tipo medida          |  X = count                                                             |
+| Tipo medida          |  X = count A                                                           |
 | Fuente de medición   |  Documentación oficial de la herramienta                               |
 
 
@@ -69,8 +69,8 @@
 |----------------------|--------------------------|
 | Propósito            | ¿Cuántos formatos de exportación permite la herramienta?                            |
 | Método de aplicación | Búsqueda y conteo en la documentación oficial de la herramienta o en la propia herramienta                         |
-| Medición fórmula     | X = A donde A es el número de formatos |
-| Interpretación       | Cuantos más formatos, mejor                         |
-| Tipo escala          | Absoluta                        |
-| Tipo medida          | X = count A                         |
-| Fuente de medición   | Documentación oficial y herramienta                         |
+| Medición fórmula     | X = A donde A es el número de formatos  |
+| Interpretación       | Cuantos más formatos, mejor             |
+| Tipo escala          | Absoluta                                |
+| Tipo medida          | X = count A                             |
+| Fuente de medición   | Documentación oficial y herramienta     |
