@@ -38,7 +38,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |------------------|----------|----------|
 |                  |          |          |
 |                  |          |          |
-|                  |          |          |
+| Juan José Santos |  1-2,5   |   3-11   |
 |                  |          |          |
 
 
