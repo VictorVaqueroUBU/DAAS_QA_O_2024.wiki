@@ -6,7 +6,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |------------------|----------|----------|---------|-----------|
 |                  |          |          |         |           |
 |                  |          |          |         |           |
-|                  |          |          |         |           |
+| Juan José Santos |  0-0     |   0-1,5  |  0-4,5  | 99,5-155  |
 |                  |          |          |         |           |
 
 ### Métricas de clases
