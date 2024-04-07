@@ -4,7 +4,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Carlos   | Tematica juegos java                                     	  |              |
+| Carlos   | Ahorcado                                                 	  |              |
 | Hugo de la Cámara   | Ajedrez                                    		  |              |
 | Juanjo   | Tic Tac Toe                                      			  |              |
 | Victor   | Componente 14                                        		  |              |
