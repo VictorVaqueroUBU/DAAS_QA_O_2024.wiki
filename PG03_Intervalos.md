@@ -2,22 +2,22 @@ En este apartado se presentan un resumen de los intervalos propuestos por los es
 En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de medición con SourceMeter y este otro [vídeo](https://youtu.be/8Sxzlf5Z5ng) te enseña a calcular los valores umbrales de medidas utilizando el cuartil primero y tercero.
 
 ### Métricas de paquetes
-| Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
-|------------------|----------|----------|---------|-----------|
-|                  |          |          |         |           |
-|                  |          |          |         |           |
-| Juan José Santos |  0-0     |   0-1,5  |  0-4,5  | 99,5-155  |
-|                  |          |          |         |           |
+| Nombre apellidos |    NA    |    NCL   |    NM    |   TLLOC   |
+|------------------|----------|----------|----------|-----------|
+|                  |          |          |          |           |
+|                  |          |          |          |           |
+| Juan José Santos |  0-0     |  0-1,5   |  0-4,5   | 99,5-155  |
+| Víctor M. Vaquero|  0-0     |  0-3     |  0-53,25 | 2717-2717 |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
 
-| Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
-|------------------|---------|---------|---------|---------|---------|---------|----------|
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-| Juan José Santos |  1-18   |   1-9   |  0-2,5  |  0,5-1  |   0-0   |   0-0   |  7,5-54  |
-|                  |         |         |         |         |         |         |          |
+| Nombre apellidos |   WMC    |   RFC    |   CBO    |   LCOM5   |   DIT   |    NOC   |   TLLOC    |
+|------------------|----------|----------|----------|-----------|---------|----------|------------|
+|                  |          |          |          |           |         |          |            |
+|                  |          |          |          |           |         |          |            |
+| Juan José Santos |  1-18    |   1-9    |  0-2,5   |  0,5-1    |   0-0   |   0-0    |  7,5-54    |
+| Víctor M. Vaquero|  5,25-41 |5,75-30,25|  1-6,25  |    1-1,25 |   0-1,25|   0-0,25 |26,75-164,75|
 
         
 
@@ -28,7 +28,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                  |           |           |           |            |
 |                  |           |           |           |            |
 | Juan José Santos |   0-0     |   1-6,5   |   2-26,5  |   7,5-54   |
-|                  |           |           |           |            |
+| Víctor M. Vaquero|   0-0     |14,5-52    |  17-100,25|            |
 
 
 
@@ -39,7 +39,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                  |          |          |
 |                  |          |          |
 | Juan José Santos |  1-2,5   |   3-11   |
-|                  |          |          |
+| Víctor M. Vaquero|  1-3     |   3-10   |
 
 
 
