@@ -7,6 +7,6 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Carlos   | Ahorcado                                                 	  |              |
 | Hugo de la Cámara   | Ajedrez                                    		  |              |
 | Juanjo   | Tic Tac Toe                                      			  |              |
-| Victor   | Componente 14                                        		  |              |
+| Victor   | SuperMario                                        		  | 2717         |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
