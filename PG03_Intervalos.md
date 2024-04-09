@@ -5,7 +5,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |    NA    |    NCL   |    NM    |   TLLOC   |
 |------------------|----------|----------|----------|-----------|
 | Carlos Barrio    |  0-0     | 0,75-2,25|  0-0     | 56,5-112,5|
-|                  |          |          |          |           |
+| Hugo de la Camara|  0-0     | 0,75-7,5 |          |           |
 | Juan José Santos |  0-0     |  0-1,5   |  0-4,5   | 99,5-155  |
 | Víctor M. Vaquero|  0-0     |  0-3     |  0-53,25 | 2717-2717 |
 
