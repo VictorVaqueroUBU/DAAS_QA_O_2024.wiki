@@ -1,6 +1,14 @@
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 1
+Para el caso de mi proyecto, estas son las conclusiones a las que he llegado en relación a los resultados de mis métricas y las ponderadas:
 
-Analizar los valores de las medidas (umbrales y anómalos)  desglosando por autor/tipo de entidad y por tipo de característica de la entidad de código (tamaño complejidad, herencia...) 
+Métricas de Paquete:
+Para el proyecto "Ahorcado", las métricas de paquete están dentro de los valores recomendados en términos de TLOC y NA, lo que indica un buen tamaño y estabilidad. Sin embargo, el número de clases y métodos es algo bajo, lo que podría señalar un diseño más monolítico o menos modular.
+
+Métricas de Clase:
+Las clases del "Ahorcado" mantienen una complejidad y acoplamiento moderado, alineados con los valores recomendados, lo que sugiere una buena calidad en el diseño de las clases. La cohesión y la herencia son bajas, lo que podría apuntar a un estilo de diseño más simple y menos jerárquico.
+
+Métricas de Método:
+Los métodos en el "Ahorcado" se ajustan a los valores recomendados en cuanto a complejidad y tamaño, lo que refleja una buena práctica de codificación que favorece la mantenibilidad y la legibilidad. Sin embargo, hay espacio para incrementar la complejidad si fuera necesario sin exceder los límites recomendados.
 
 
 ## Conclusiones intervalos de medidas y valores anómalos para Ajedrez
