@@ -21,10 +21,14 @@ conclusiones:
 * Métricas de métodos:
 > Constamos de una complejidad ciclomática leve por lo que en cada método se tienen pocas rutas de control de flujo.
 
-## Conclusiones intervalos de medidas y valores anómalos del grupo 3
-
-
-
+## Conclusiones intervalos de medidas y valores anómalos para TicTacToe
+Comparando la solución del proyecto TicTacToe contra las medias ponderas obtenidas de los valores de los cuatro proyectos podemos observar, que:
+* Métricas de paquete:
+> Podemos observar que las métricas están más cerca de los umbrales más bajos de la media ponderada. Eso puede ser debido a que el proyecto de TicTacToe es de los más pequeños.
+* Métricas de clase:
+> Al comparar con las medias ponderadas, a nivel de clase podemos encontrar que el proyecto TicTacToe se encuentra encuadrado correctamente en los percentiles generados.
+* Métricas de métodos:
+> Al igual que las métricas de clase, al comparar con las medias ponderadas, podemos encontrar que el proyecto TicTacToe se encuentra correctamente en los rangos de los percentiles generados.
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 4
 
