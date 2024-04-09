@@ -9,4 +9,4 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Juanjo   | Tic Tac Toe                                      			  |     155      |
 | Victor   | SuperMario                                        		  | 2717         |
 |------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+|                  | Suma total de TLLOC                                  |    4655          |
