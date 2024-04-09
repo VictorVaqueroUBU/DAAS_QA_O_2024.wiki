@@ -4,8 +4,14 @@ Analizar los valores de las medidas (umbrales y anómalos)  desglosando por auto
 
 
 ## Conclusiones intervalos de medidas y valores anómalos para Ajedrez
-
-
+En mi caso, una vez halladas las medias ponderadas de los valores, que nos da una estimación de lo que se recomienda obtener, llego a las siguientes
+conclusiones:
+* Métricas de paquete:
+> Todos los valores entran en el rango aproximado que se recomienda, a excepción de la métrica NCL que debería reducirla un poco de cara a una mejor optimización del código y la métrica TLLOC la cual ocurre lo contrario y es que debería aumentarla ligeramente.
+* Métricas de clase:
+> El WMC está estable por lo que el mantenimiento de las clases es sencillo. El DIT nos indica que se tiene un árbol de una profundidad moderada y el RFC que la compresión de las clases es sencillo y el numero de fallos óptimo.
+* Métricas de métodos:
+> Constamos de una complejidad ciclomática leve por lo que en cada método se tienen pocas rutas de control de flujo.
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 3
 
