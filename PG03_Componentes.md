@@ -4,7 +4,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Carlos   | Ahorcado                                                 	  |              |
+| Carlos   | Ahorcado                                                 	  |   177        |
 | Hugo de la Cámara   | Ajedrez                                           |     1606     |
 | Juanjo   | Tic Tac Toe                                      			  |     155      |
 | Victor   | SuperMario                                        		  | 2717         |
