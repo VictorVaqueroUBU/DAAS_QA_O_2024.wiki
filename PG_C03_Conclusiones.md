@@ -26,3 +26,5 @@ conclusiones:
 ## Conclusión de general convergencia
 
 Analizar los datos en común 
+
+Los intervalos han sido hallados en [la siguiente hoja de cálculo.](https://universidaddeburgos-my.sharepoint.com/:x:/r/personal/vvm1002_alu_ubu_es/_layouts/15/Doc.aspx?sourcedoc=%7B71691422-7cae-4c7f-a35e-f2308ef4e110%7D&action=default) 
