@@ -30,10 +30,14 @@ Comparando la solución del proyecto TicTacToe contra las medias ponderas obteni
 * Métricas de métodos:
 > Al igual que las métricas de clase, al comparar con las medias ponderadas, podemos encontrar que el proyecto TicTacToe se encuentra correctamente en los rangos de los percentiles generados.
 
-## Conclusiones intervalos de medidas y valores anómalos del grupo 4
-
-
-
+## Conclusiones intervalos de medidas y valores anómalos para SuperMarioJava
+Basándonos en la relación entre los valores del proyecto SuperMarioJava, así como los valores recomendados, podemos sacar las siguientes conclusiones:
+* Métricas de paquete:
+> Las métricas de paquete del proyecto SuperMarioJava muestran una distribución similar en términos de número de atributos y clases en comparación con los valores recomendados. Sin embargo, el número de métodos por paquete y el total de líneas de código lógico por paquete del proyecto son significativamente mayores en comparación con los valores recomendados, lo que sugiere áreas de posible mejora en términos de tamaño y complejidad del código.
+* Métricas de clase:
+> Las métricas de clases del proyecto SuperMarioJava muestran una mayor variabilidad en comparación con los valores recomendados en términos de la cantidad de métodos ponderados por clase, la complejidad de las clases, el acoplamiento entre objetos y la falta de cohesión en los métodos. Los valores del proyecto están fuera del rango de los valores recomendados en varias métricas, lo que sugiere áreas de posible mejora en la estructura y diseño del código.
+* Métricas de métodos:
+> Las métricas de métodos del proyecto SuperMarioJava muestran una variabilidad adecuada en comparación con los valores recomendados en términos de complejidad ciclomática y tamaño de los métodos. Aunque hay una ligera discrepancia en la complejidad ciclomática, los valores del proyecto están dentro de los límites aceptables y no se consideran anómalos.
 
 ## Conclusión de general convergencia
 
