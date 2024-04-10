@@ -28,7 +28,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Carlos Barrio    |   0-0     | 1,5-3,75  | 3,25-21,75|   12-33,5  |
 | Hugo de la Cámara|   0-0     |  1-13,25  | 5,75-48,5 |  16,25-64  |
 | Juan José Santos |   0-0     |   1-6,5   |   2-26,5  |   7,5-54   |
-| Víctor M. Vaquero|   0-0     |14,5-52    |  17-100,25|            |
+| Víctor M. Vaquero|   0-0     |14,5-52    |  17-100,25|26,75-164,75|
 
 
 
