@@ -41,4 +41,38 @@ Basándonos en la relación entre los valores del proyecto SuperMarioJava, así 
 
 ## Conclusión de general convergencia
 
+1. ¿Convergen los estadísticos Q1 y Q3 en los diferentes proyectos seleccionados? ¿Ocurre lo mismo con la media aritmética y la mediana? 
+
+Hay métricas como LCOM5, DIT, NOC, NA, McCC, TLLOC que, sí que se podría llegar a decir que convergen, destacando la complejidad ciclomatica de McCabe. 
+
+El comportamiento con las medias y medianas es bastante similar. 
+
+Al mirar el resto de las métricas de Q1 y Q3 en los diferentes proyectos, no parece haber una convergencia clara. Los rangos varían significativamente entre proyectos. 
+
+2. ¿Es posible la evaluación automatizada de un proyecto a través de valores estadísticos de sus métricas? 
+
+   - Sí, es posible la evaluación automatizada de un proyecto utilizando valores estadísticos de sus métricas. Estos datos pueden proporcionar herramientas de análisis estático de código, que pueden interpretarse para evaluar la calidad del código, la complejidad, y otros factores importantes de un proyecto de software. 
+
+3. ¿Los valores de las métricas pueden depender de los tipos de software? 
+
+   - Absolutamente, los valores de las métricas pueden variar según los tipos de software. Por ejemplo, un software de sistemas embebidos puede requerir una robustez y eficiencia que resultaría en diferentes métricas de complejidad o rendimiento en comparación con una aplicación de negocio. 
+
+4. ¿El proceso puede influir en la calidad del producto? ¿Crees que sería interesante añadir al estudio métricas de proceso? ¿Cuáles? 
+
+   - El proceso de desarrollo de software tiene un impacto directo en la calidad del producto final. Incorporar métricas de proceso puede ser muy valioso para comprender cómo las prácticas de desarrollo afectan el resultado. Algunas métricas de proceso relevantes podrían incluir: 
+
+     - Tiempo de respuesta a fallos. 
+
+     - Frecuencia de integración de código. 
+
+     - Tiempo de ciclo desde el compromiso de código (commit) hasta la producción. 
+
+     - Porcentaje de cobertura de pruebas automáticas. 
+
+   - Velocidad del equipo de desarrollo (por ejemplo, puntos de historia completados por sprint). 
+
+     - Nivel de satisfacción del equipo. 
+
+Incluir estas métricas de proceso puede proporcionar una visión más completa de la salud del proyecto, incluyendo aspectos como la eficiencia, la eficacia y la moral del equipo de desarrollo, lo cual es tan importante como la calidad del código en la entrega de un software de alta calidad. 
+
 Los intervalos han sido hallados en [la siguiente hoja de cálculo.](https://universidaddeburgos-my.sharepoint.com/:x:/r/personal/vvm1002_alu_ubu_es/_layouts/15/Doc.aspx?sourcedoc=%7B71691422-7cae-4c7f-a35e-f2308ef4e110%7D&action=default) 
