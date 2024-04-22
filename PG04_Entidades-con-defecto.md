@@ -87,7 +87,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-| Tradition Breaker           | Clase          | Main            | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Main.java         |                         |  inCode y PMD                  |
+| Tradition Breaker           | Clase          | Main            | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Main.java         |  NLOC LCOM NOA NOM WMC                       |  inCode y PMD                  |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
