@@ -77,9 +77,9 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Data Class |   Clase   |    Coin     | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Coin.java        |   WMC, LCOM y NOA                    |   InCode y PMD                 |
 | Data Clump |   Clase   |ImagesEffects.paintRotatedImg | [Línea 98](https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/ImagesEffects.java#L98) |                 |   InCode                       |
-| Data Clump |   Clase   |ImagesEffects.paintShearImg |   Línea 88    	                                                       								                                      |                       |   InCode                       |
-| Data Clump |   Clase   |ImagesEffects.paintAlphaImg |   Línea 27    	                                                       								                                      |                       |   InCode                       |
-| Data Clump |   Clase   |ImagesEffects.paintAlphaImg (Polymorph) | Línea 35	                                                       								                                  |                       |   InCode                       |
+| Data Clump |   Clase   |ImagesEffects.paintShearImg | [Línea 88](https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/ImagesEffects.java#L88)   |                 |   InCode                       |
+| Data Clump |   Clase   |ImagesEffects.paintAlphaImg | [Línea 27](https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/ImagesEffects.java#L27)   |                 |   InCode                       |
+| Data Clump |   Clase   |ImagesEffects.paintAlphaImg (Polymorph) | [Línea 35](https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/ImagesEffects.java#L35) |       |   InCode                       |
 |            |           |             |          |                         |                    |
 
 
