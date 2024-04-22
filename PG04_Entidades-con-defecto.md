@@ -37,7 +37,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+| God Class  | Class     |  Player     | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Player.java         |                         |  InCode y PMD                  |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -99,7 +99,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|  Schizophrenic Class          |  Clase         |  Player           | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Player.java         |                         |    inCode y PMD                |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
