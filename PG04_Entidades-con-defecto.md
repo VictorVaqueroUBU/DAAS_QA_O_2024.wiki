@@ -79,7 +79,7 @@ C6: Otras consultas aplicadas para la detección.
 | Data Clump |   Clase   |ImagesEffects| paintRotatedImg      	                                                       								                                      |                       |   InCode                       |
 | Data Clump |   Clase   |ImagesEffects| paintShearImg      	                                                       								                                      |                       |   InCode                       |
 | Data Clump |   Clase   |ImagesEffects| paintAlphaImg      	                                                       								                                      |                       |   InCode                       |
-|            |           |             |          |                         |                    |
+| Data Clump |   Clase   |ImagesEffects| paintAlphaImg (Polymorph) 	                                                       								                                  |                       |   InCode                       |
 |            |           |             |          |                         |                    |
 
 
