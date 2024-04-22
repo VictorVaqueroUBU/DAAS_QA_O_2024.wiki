@@ -38,7 +38,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | God Class  | Class     |  Player     | [Toda la clase](https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Player.java)         |   SIX y DIT                      |  InCode y PMD                  |
-|            |           |             |          |                         |                    |
+| God Class  | Class     |  Sprite.java  | [Toda la clase](https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Sprite.java)| WMC=75, ATFD=58, TCC=31.127% | PMD  
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
