@@ -63,7 +63,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+| SimplifiedTernary | Método | Sprite.setPreferredSize | [Línea 270](https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Sprite.java#L270)| |  PMD       |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
