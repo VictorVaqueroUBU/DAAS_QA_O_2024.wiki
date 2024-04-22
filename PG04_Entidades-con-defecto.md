@@ -75,7 +75,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-| Data Class |   Clase   |    Coin     | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Coin.java        |                       |   InCode y PMD                 |
+| Data Class |   Clase   |    Coin     | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Coin.java        |   WMC, LCOM y NOA                    |   InCode y PMD                 |
 | Data Clump |   Clase   |ImagesEffects| paintRotatedImg      	                                                       								                                      |                       |   InCode                       |
 | Data Clump |   Clase   |ImagesEffects| paintShearImg      	                                                       								                                      |                       |   InCode                       |
 | Data Clump |   Clase   |ImagesEffects| paintAlphaImg      	                                                       								                                      |                       |   InCode                       |
@@ -99,7 +99,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|  Schizophrenic Class          |  Clase         |  Player           | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Player.java         |    CBO LCOM                     |    inCode y PMD                |
+|  Schizophrenic Class          |  Clase         |  Player           | Toda la clase https://github.com/ProgrammingHeroes/SuperMarioJava/blob/master/src/com/blogspot/programmingheroes/supermariojava/Player.java         |                         |    inCode y PMD                |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
